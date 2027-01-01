@@ -87,38 +87,67 @@ export class TelemetryStream extends DurableObject<Bindings> {
       }
     )
   }
-  private store(data: Uint8Array<ArrayBuffer>, index: number, code: StoreRow['condition']): RowResult {
-    const r = decodeValid(data, index)
-    const wire = data.buffer.slice(index * WIDTH, (index + 1) * WIDTH)
-    const inserted = this.sql
-      .exec<{ id: number }>(
-        `INSERT INTO samples
-      (sensor,sequence,recorded,metric,value,low,high,battery,quality,condition,wire)
-      VALUES(?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(sensor,sequence) DO NOTHING RETURNING id`,
-        r.sensor,
-        r.sequence,
-        r.recorded,
-        r.metric,
-        r.value,
-        r.low,
-        r.high,
-        r.battery,
-        r.quality,
-        code,
-        wire,
+  private storeBatch(bytes: Uint8Array<ArrayBuffer>, outcomes: RowResult[], totals: Totals) {
+    const candidates = outcomes.flatMap(({ index, code }) =>
+      valid(code) ? [{ index, ...decodeValid(bytes, index), condition: code }] : [],
+    )
+    if (!candidates.length) return
+    // Preserve the first valid row in wire order. SQLite does not promise
+    // a RETURNING order, so reconcile by identity rather than array position.
+    const insert = this.sql
+      .exec<{ sensor: number; sequence: number; id: number }>(
+        `
+      INSERT INTO samples(sensor,sequence,recorded,metric,value,low,high,battery,quality,condition,wire)
+      SELECT json_extract(j.value,'$.sensor'),json_extract(j.value,'$.sequence'),
+             json_extract(j.value,'$.recorded'),json_extract(j.value,'$.metric'),
+             json_extract(j.value,'$.value'),json_extract(j.value,'$.low'),json_extract(j.value,'$.high'),
+             json_extract(j.value,'$.battery'),json_extract(j.value,'$.quality'),json_extract(j.value,'$.condition'),
+             substr(?,1+32*json_extract(j.value,'$.index'),32)
+        FROM json_each(?) j WHERE 1 ORDER BY j.key
+        ON CONFLICT(sensor,sequence) DO NOTHING RETURNING sensor,sequence,id`,
+        bytes.buffer,
+        JSON.stringify(candidates),
       )
       .toArray()
-      .at(0)
-    if (inserted) return { index, outcome: 'accepted', event: inserted.id, code }
-    const prior = this.sql
-      .exec<{ id: number; same: number }>(
-        'SELECT id,wire=? same FROM samples WHERE sensor=? AND sequence=?',
-        wire,
-        r.sensor,
-        r.sequence,
-      )
-      .one()
-    return { index, outcome: prior.same ? 'duplicate' : 'conflict', event: prior.id, code }
+    const key = (r: { sensor: number; sequence: number }) => `${String(r.sensor)}/${r.sequence}`
+    const ids = new Map(insert.map((row) => [key(row), row.id]))
+    const repeats: number[][] = []
+    for (const row of candidates) {
+      const event = ids.get(key(row))
+      const result = outcomes[row.index]
+      if (!result) throw Error('missing_result')
+      if (event === undefined) {
+        repeats.push([row.index, row.sensor, row.sequence])
+        continue
+      }
+      result.outcome = 'accepted'
+      result.event = event
+      totals.accepted++
+      if (row.condition !== 'within') totals.excursions++
+      ids.delete(key(row))
+    }
+    if (repeats.length) {
+      const existing = this.sql
+        .exec<{ idx: number; id: number; same: number }>(
+          `
+        SELECT json_extract(j.value,'$[0]') idx,s.id,
+               s.wire=substr(?,1+32*json_extract(j.value,'$[0]'),32) same
+          FROM json_each(?) j JOIN samples s
+            ON s.sensor=json_extract(j.value,'$[1]') AND s.sequence=json_extract(j.value,'$[2]')`,
+          bytes.buffer,
+          JSON.stringify(repeats),
+        )
+        .toArray()
+      if (existing.length !== repeats.length) throw Error('missing_original')
+      for (const saved of existing) {
+        const result = outcomes[saved.idx]
+        if (!result) throw Error('missing_result')
+        result.outcome = saved.same ? 'duplicate' : 'conflict'
+        result.event = saved.id
+        if (saved.same) totals.duplicates++
+        else totals.conflicts++
+      }
+    }
   }
 
   ingest(raw: ArrayBuffer, engine: Engine, dryRun: boolean): Result {
@@ -137,29 +166,16 @@ export class TelemetryStream extends DurableObject<Bindings> {
       const answers = validators[engine](bytes)
       const totals = zero()
       totals.received = answers.length
-      const outcomes: RowResult[] = []
-      for (const [index, n] of answers.entries()) {
+      const outcomes: RowResult[] = Array.from(answers, (n, index) => {
         const code = codeAt(n)
-        if (!valid(code)) {
-          totals.rejected++
-          outcomes.push({ index, code, event: null, outcome: 'rejected' })
-          continue
-        }
-        if (dryRun) {
-          outcomes.push({ index, code, event: null, outcome: 'valid' })
-          continue
-        }
-        const saved = this.store(bytes, index, code)
-        outcomes.push(saved)
-        if (saved.outcome === 'duplicate') totals.duplicates++
-        else if (saved.outcome === 'conflict') totals.conflicts++
-        else {
-          totals.accepted++
-          if (code !== 'within') totals.excursions++
-        }
-      }
+        if (!valid(code)) totals.rejected++
+        return { index, code, event: null, outcome: valid(code) ? 'valid' : 'rejected' }
+      })
       let receipt: number | null = null
       if (!dryRun) {
+        this.storeBatch(bytes, outcomes, totals)
+        if (totals.received !== totals.accepted + totals.rejected + totals.duplicates + totals.conflicts)
+          throw Error('unaccounted_rows')
         const values = [
           totals.received,
           totals.accepted,
