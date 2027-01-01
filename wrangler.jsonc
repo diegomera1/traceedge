@@ -1,0 +1,33 @@
+{
+  "name": "traceedge-local",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "vars": {
+    "LOCAL_DEMO": "enabled"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "STREAMS",
+        "class_name": "TelemetryStream"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "TelemetryStream"
+      ]
+    }
+  ]
+}
