@@ -16,7 +16,7 @@
     "format": "biome check --write src worker shared tests e2e scripts bench *.ts && cargo fmt --manifest-path validator/Cargo.toml",
     "e2e": "npm run build && playwright test",
     "compile": "cargo build --manifest-path validator/Cargo.toml --release --locked --offline --target wasm32-unknown-unknown && node scripts/module.mjs",
-    "bench": "npm run build && node bench/run.ts",
+    "bench": "npm run compile && node bench/run.ts",
     "sample": "node scripts/send.ts"
   },
   "dependencies": {
