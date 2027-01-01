@@ -1,0 +1,1303 @@
+{
+  "round": 3,
+  "seed": 314159,
+  "kernel": [
+    {
+      "mixed": true,
+      "batchSize": 512,
+      "inputSha": "1a00757c73be1454c7a226fdd03a7a0ee3f0cba5327472d94db848b0e412705c",
+      "outputSha": "afd8cf71949ce4aa6957e9703e446bc188d0649a63f6a2af9a5febb8442a4ee9",
+      "rowsPerPass": 8192,
+      "sampleRows": 131072,
+      "invalidRows": 2068,
+      "pairs": [
+        {
+          "first": "wasm",
+          "typescript": 3000250,
+          "wasm": 710750
+        },
+        {
+          "first": "wasm",
+          "typescript": 2788375,
+          "wasm": 786875
+        },
+        {
+          "first": "typescript",
+          "typescript": 2726334,
+          "wasm": 773708
+        },
+        {
+          "first": "typescript",
+          "typescript": 3056125,
+          "wasm": 891834
+        },
+        {
+          "first": "wasm",
+          "typescript": 2949834,
+          "wasm": 778208
+        },
+        {
+          "first": "wasm",
+          "typescript": 2833000,
+          "wasm": 811625
+        },
+        {
+          "first": "typescript",
+          "typescript": 2933458,
+          "wasm": 735667
+        },
+        {
+          "first": "typescript",
+          "typescript": 2753042,
+          "wasm": 797042
+        },
+        {
+          "first": "wasm",
+          "typescript": 2794500,
+          "wasm": 741333
+        },
+        {
+          "first": "wasm",
+          "typescript": 2906791,
+          "wasm": 734250
+        },
+        {
+          "first": "typescript",
+          "typescript": 2708875,
+          "wasm": 787459
+        },
+        {
+          "first": "typescript",
+          "typescript": 2864542,
+          "wasm": 1018125
+        },
+        {
+          "first": "wasm",
+          "typescript": 2938167,
+          "wasm": 794792
+        },
+        {
+          "first": "wasm",
+          "typescript": 2924125,
+          "wasm": 782834
+        },
+        {
+          "first": "typescript",
+          "typescript": 2747833,
+          "wasm": 757916
+        },
+        {
+          "first": "typescript",
+          "typescript": 2911083,
+          "wasm": 759750
+        },
+        {
+          "first": "wasm",
+          "typescript": 2738709,
+          "wasm": 725167
+        },
+        {
+          "first": "wasm",
+          "typescript": 2819541,
+          "wasm": 759125
+        },
+        {
+          "first": "typescript",
+          "typescript": 2924709,
+          "wasm": 754083
+        },
+        {
+          "first": "typescript",
+          "typescript": 2836209,
+          "wasm": 743708
+        },
+        {
+          "first": "wasm",
+          "typescript": 3042917,
+          "wasm": 784125
+        },
+        {
+          "first": "wasm",
+          "typescript": 3062250,
+          "wasm": 768209
+        },
+        {
+          "first": "typescript",
+          "typescript": 2950667,
+          "wasm": 811166
+        },
+        {
+          "first": "typescript",
+          "typescript": 2864958,
+          "wasm": 772458
+        }
+      ]
+    },
+    {
+      "mixed": true,
+      "batchSize": 1,
+      "inputSha": "1a00757c73be1454c7a226fdd03a7a0ee3f0cba5327472d94db848b0e412705c",
+      "outputSha": "afd8cf71949ce4aa6957e9703e446bc188d0649a63f6a2af9a5febb8442a4ee9",
+      "rowsPerPass": 8192,
+      "sampleRows": 131072,
+      "invalidRows": 2068,
+      "pairs": [
+        {
+          "first": "wasm",
+          "typescript": 12467458,
+          "wasm": 8106959
+        },
+        {
+          "first": "wasm",
+          "typescript": 12519750,
+          "wasm": 8222083
+        },
+        {
+          "first": "typescript",
+          "typescript": 12659250,
+          "wasm": 8295084
+        },
+        {
+          "first": "typescript",
+          "typescript": 12239333,
+          "wasm": 8465292
+        },
+        {
+          "first": "wasm",
+          "typescript": 12173209,
+          "wasm": 8520125
+        },
+        {
+          "first": "wasm",
+          "typescript": 12164750,
+          "wasm": 8025667
+        },
+        {
+          "first": "typescript",
+          "typescript": 12203041,
+          "wasm": 8231834
+        },
+        {
+          "first": "typescript",
+          "typescript": 12240916,
+          "wasm": 8174208
+        },
+        {
+          "first": "wasm",
+          "typescript": 12678666,
+          "wasm": 8256042
+        },
+        {
+          "first": "wasm",
+          "typescript": 11998000,
+          "wasm": 8434417
+        },
+        {
+          "first": "typescript",
+          "typescript": 12505708,
+          "wasm": 8140750
+        },
+        {
+          "first": "typescript",
+          "typescript": 12272291,
+          "wasm": 8321083
+        },
+        {
+          "first": "wasm",
+          "typescript": 12277750,
+          "wasm": 8226458
+        },
+        {
+          "first": "wasm",
+          "typescript": 12344167,
+          "wasm": 8042167
+        },
+        {
+          "first": "typescript",
+          "typescript": 12315209,
+          "wasm": 8167833
+        },
+        {
+          "first": "typescript",
+          "typescript": 12214542,
+          "wasm": 8017166
+        },
+        {
+          "first": "wasm",
+          "typescript": 12298250,
+          "wasm": 8164000
+        },
+        {
+          "first": "wasm",
+          "typescript": 12380125,
+          "wasm": 8285250
+        },
+        {
+          "first": "typescript",
+          "typescript": 12163958,
+          "wasm": 8067417
+        },
+        {
+          "first": "typescript",
+          "typescript": 12365834,
+          "wasm": 8157375
+        },
+        {
+          "first": "wasm",
+          "typescript": 12235708,
+          "wasm": 7863625
+        },
+        {
+          "first": "wasm",
+          "typescript": 12748083,
+          "wasm": 7953958
+        },
+        {
+          "first": "typescript",
+          "typescript": 12220459,
+          "wasm": 8071458
+        },
+        {
+          "first": "typescript",
+          "typescript": 12080375,
+          "wasm": 8119750
+        }
+      ]
+    },
+    {
+      "mixed": true,
+      "batchSize": 16,
+      "inputSha": "1a00757c73be1454c7a226fdd03a7a0ee3f0cba5327472d94db848b0e412705c",
+      "outputSha": "afd8cf71949ce4aa6957e9703e446bc188d0649a63f6a2af9a5febb8442a4ee9",
+      "rowsPerPass": 8192,
+      "sampleRows": 131072,
+      "invalidRows": 2068,
+      "pairs": [
+        {
+          "first": "wasm",
+          "typescript": 3623042,
+          "wasm": 1258458
+        },
+        {
+          "first": "wasm",
+          "typescript": 3460000,
+          "wasm": 1256916
+        },
+        {
+          "first": "typescript",
+          "typescript": 3245667,
+          "wasm": 1281250
+        },
+        {
+          "first": "typescript",
+          "typescript": 3492875,
+          "wasm": 1233708
+        },
+        {
+          "first": "wasm",
+          "typescript": 3283958,
+          "wasm": 1121584
+        },
+        {
+          "first": "wasm",
+          "typescript": 3633708,
+          "wasm": 1367750
+        },
+        {
+          "first": "typescript",
+          "typescript": 3274667,
+          "wasm": 1145584
+        },
+        {
+          "first": "typescript",
+          "typescript": 3594875,
+          "wasm": 1361958
+        },
+        {
+          "first": "wasm",
+          "typescript": 3694791,
+          "wasm": 1174208
+        },
+        {
+          "first": "wasm",
+          "typescript": 3462417,
+          "wasm": 1305959
+        },
+        {
+          "first": "typescript",
+          "typescript": 3493417,
+          "wasm": 1172417
+        },
+        {
+          "first": "typescript",
+          "typescript": 3578708,
+          "wasm": 1215458
+        },
+        {
+          "first": "wasm",
+          "typescript": 3543959,
+          "wasm": 1222375
+        },
+        {
+          "first": "wasm",
+          "typescript": 3450875,
+          "wasm": 1281125
+        },
+        {
+          "first": "typescript",
+          "typescript": 3402041,
+          "wasm": 1400000
+        },
+        {
+          "first": "typescript",
+          "typescript": 3472708,
+          "wasm": 1181875
+        },
+        {
+          "first": "wasm",
+          "typescript": 3390000,
+          "wasm": 1125042
+        },
+        {
+          "first": "wasm",
+          "typescript": 3379750,
+          "wasm": 1159583
+        },
+        {
+          "first": "typescript",
+          "typescript": 3243958,
+          "wasm": 1229500
+        },
+        {
+          "first": "typescript",
+          "typescript": 3537667,
+          "wasm": 1310792
+        },
+        {
+          "first": "wasm",
+          "typescript": 3442833,
+          "wasm": 1185500
+        },
+        {
+          "first": "wasm",
+          "typescript": 3413042,
+          "wasm": 1232833
+        },
+        {
+          "first": "typescript",
+          "typescript": 3490500,
+          "wasm": 1158042
+        },
+        {
+          "first": "typescript",
+          "typescript": 3464292,
+          "wasm": 1238125
+        }
+      ]
+    },
+    {
+      "mixed": true,
+      "batchSize": 128,
+      "inputSha": "1a00757c73be1454c7a226fdd03a7a0ee3f0cba5327472d94db848b0e412705c",
+      "outputSha": "afd8cf71949ce4aa6957e9703e446bc188d0649a63f6a2af9a5febb8442a4ee9",
+      "rowsPerPass": 8192,
+      "sampleRows": 131072,
+      "invalidRows": 2068,
+      "pairs": [
+        {
+          "first": "wasm",
+          "typescript": 3127042,
+          "wasm": 833708
+        },
+        {
+          "first": "wasm",
+          "typescript": 3134875,
+          "wasm": 912833
+        },
+        {
+          "first": "typescript",
+          "typescript": 2988917,
+          "wasm": 1026167
+        },
+        {
+          "first": "typescript",
+          "typescript": 2995291,
+          "wasm": 866750
+        },
+        {
+          "first": "wasm",
+          "typescript": 2903917,
+          "wasm": 884167
+        },
+        {
+          "first": "wasm",
+          "typescript": 3112208,
+          "wasm": 922250
+        },
+        {
+          "first": "typescript",
+          "typescript": 2959208,
+          "wasm": 913458
+        },
+        {
+          "first": "typescript",
+          "typescript": 3011167,
+          "wasm": 873083
+        },
+        {
+          "first": "wasm",
+          "typescript": 2938167,
+          "wasm": 818291
+        },
+        {
+          "first": "wasm",
+          "typescript": 3077291,
+          "wasm": 1001292
+        },
+        {
+          "first": "typescript",
+          "typescript": 2845959,
+          "wasm": 873041
+        },
+        {
+          "first": "typescript",
+          "typescript": 3014833,
+          "wasm": 966625
+        },
+        {
+          "first": "wasm",
+          "typescript": 3102042,
+          "wasm": 850959
+        },
+        {
+          "first": "wasm",
+          "typescript": 3130292,
+          "wasm": 984667
+        },
+        {
+          "first": "typescript",
+          "typescript": 2986709,
+          "wasm": 997667
+        },
+        {
+          "first": "typescript",
+          "typescript": 3170417,
+          "wasm": 964500
+        },
+        {
+          "first": "wasm",
+          "typescript": 2857625,
+          "wasm": 1000083
+        },
+        {
+          "first": "wasm",
+          "typescript": 3381208,
+          "wasm": 869083
+        },
+        {
+          "first": "typescript",
+          "typescript": 3097292,
+          "wasm": 1003625
+        },
+        {
+          "first": "typescript",
+          "typescript": 3065000,
+          "wasm": 854417
+        },
+        {
+          "first": "wasm",
+          "typescript": 3142417,
+          "wasm": 832625
+        },
+        {
+          "first": "wasm",
+          "typescript": 3145083,
+          "wasm": 920250
+        },
+        {
+          "first": "typescript",
+          "typescript": 3026084,
+          "wasm": 821709
+        },
+        {
+          "first": "typescript",
+          "typescript": 3042666,
+          "wasm": 914625
+        }
+      ]
+    },
+    {
+      "mixed": false,
+      "batchSize": 512,
+      "inputSha": "a874f2fcdb32e2c5dbe338f25fdc45e26e4c72dc51f5fcc50111c7d6cd7b0d39",
+      "outputSha": "517221cfe6a927cdd632fbf156136588743ad481e00f098e36558826404bc9a4",
+      "rowsPerPass": 8192,
+      "sampleRows": 131072,
+      "invalidRows": 0,
+      "pairs": [
+        {
+          "first": "wasm",
+          "typescript": 2866916,
+          "wasm": 711041
+        },
+        {
+          "first": "wasm",
+          "typescript": 2816625,
+          "wasm": 696750
+        },
+        {
+          "first": "typescript",
+          "typescript": 2947125,
+          "wasm": 884542
+        },
+        {
+          "first": "typescript",
+          "typescript": 2880584,
+          "wasm": 733292
+        },
+        {
+          "first": "wasm",
+          "typescript": 2843417,
+          "wasm": 746042
+        },
+        {
+          "first": "wasm",
+          "typescript": 2913792,
+          "wasm": 727708
+        },
+        {
+          "first": "typescript",
+          "typescript": 2796875,
+          "wasm": 699667
+        },
+        {
+          "first": "typescript",
+          "typescript": 2788375,
+          "wasm": 696125
+        },
+        {
+          "first": "wasm",
+          "typescript": 2942459,
+          "wasm": 695667
+        },
+        {
+          "first": "wasm",
+          "typescript": 2779166,
+          "wasm": 708458
+        },
+        {
+          "first": "typescript",
+          "typescript": 2769958,
+          "wasm": 699625
+        },
+        {
+          "first": "typescript",
+          "typescript": 3036792,
+          "wasm": 712458
+        },
+        {
+          "first": "wasm",
+          "typescript": 2823959,
+          "wasm": 695625
+        },
+        {
+          "first": "wasm",
+          "typescript": 2974875,
+          "wasm": 744917
+        },
+        {
+          "first": "typescript",
+          "typescript": 3008042,
+          "wasm": 765375
+        },
+        {
+          "first": "typescript",
+          "typescript": 2995958,
+          "wasm": 757458
+        },
+        {
+          "first": "wasm",
+          "typescript": 2907541,
+          "wasm": 755917
+        },
+        {
+          "first": "wasm",
+          "typescript": 2977500,
+          "wasm": 738125
+        },
+        {
+          "first": "typescript",
+          "typescript": 2910667,
+          "wasm": 772583
+        },
+        {
+          "first": "typescript",
+          "typescript": 2942833,
+          "wasm": 746917
+        },
+        {
+          "first": "wasm",
+          "typescript": 2881792,
+          "wasm": 752500
+        },
+        {
+          "first": "wasm",
+          "typescript": 2895833,
+          "wasm": 741500
+        },
+        {
+          "first": "typescript",
+          "typescript": 3037416,
+          "wasm": 709708
+        },
+        {
+          "first": "typescript",
+          "typescript": 2783334,
+          "wasm": 710625
+        }
+      ]
+    },
+    {
+      "mixed": false,
+      "batchSize": 1,
+      "inputSha": "a874f2fcdb32e2c5dbe338f25fdc45e26e4c72dc51f5fcc50111c7d6cd7b0d39",
+      "outputSha": "517221cfe6a927cdd632fbf156136588743ad481e00f098e36558826404bc9a4",
+      "rowsPerPass": 8192,
+      "sampleRows": 131072,
+      "invalidRows": 0,
+      "pairs": [
+        {
+          "first": "wasm",
+          "typescript": 11961042,
+          "wasm": 8001500
+        },
+        {
+          "first": "wasm",
+          "typescript": 11950625,
+          "wasm": 8146500
+        },
+        {
+          "first": "typescript",
+          "typescript": 12241208,
+          "wasm": 8072792
+        },
+        {
+          "first": "typescript",
+          "typescript": 12184166,
+          "wasm": 8010917
+        },
+        {
+          "first": "wasm",
+          "typescript": 12382000,
+          "wasm": 8159791
+        },
+        {
+          "first": "wasm",
+          "typescript": 12180750,
+          "wasm": 8116417
+        },
+        {
+          "first": "typescript",
+          "typescript": 12185834,
+          "wasm": 7809583
+        },
+        {
+          "first": "typescript",
+          "typescript": 12271417,
+          "wasm": 8093625
+        },
+        {
+          "first": "wasm",
+          "typescript": 12029500,
+          "wasm": 8178625
+        },
+        {
+          "first": "wasm",
+          "typescript": 12402375,
+          "wasm": 8004875
+        },
+        {
+          "first": "typescript",
+          "typescript": 11977750,
+          "wasm": 7941834
+        },
+        {
+          "first": "typescript",
+          "typescript": 11995584,
+          "wasm": 8116291
+        },
+        {
+          "first": "wasm",
+          "typescript": 12112042,
+          "wasm": 8393166
+        },
+        {
+          "first": "wasm",
+          "typescript": 12514250,
+          "wasm": 8212208
+        },
+        {
+          "first": "typescript",
+          "typescript": 11899917,
+          "wasm": 8013666
+        },
+        {
+          "first": "typescript",
+          "typescript": 12594333,
+          "wasm": 8009500
+        },
+        {
+          "first": "wasm",
+          "typescript": 12333416,
+          "wasm": 7944875
+        },
+        {
+          "first": "wasm",
+          "typescript": 12211125,
+          "wasm": 8024083
+        },
+        {
+          "first": "typescript",
+          "typescript": 12482250,
+          "wasm": 7889542
+        },
+        {
+          "first": "typescript",
+          "typescript": 11960875,
+          "wasm": 8040750
+        },
+        {
+          "first": "wasm",
+          "typescript": 12424042,
+          "wasm": 8044000
+        },
+        {
+          "first": "wasm",
+          "typescript": 11881667,
+          "wasm": 7942250
+        },
+        {
+          "first": "typescript",
+          "typescript": 12307708,
+          "wasm": 8110458
+        },
+        {
+          "first": "typescript",
+          "typescript": 11959292,
+          "wasm": 7876000
+        }
+      ]
+    },
+    {
+      "mixed": false,
+      "batchSize": 16,
+      "inputSha": "a874f2fcdb32e2c5dbe338f25fdc45e26e4c72dc51f5fcc50111c7d6cd7b0d39",
+      "outputSha": "517221cfe6a927cdd632fbf156136588743ad481e00f098e36558826404bc9a4",
+      "rowsPerPass": 8192,
+      "sampleRows": 131072,
+      "invalidRows": 0,
+      "pairs": [
+        {
+          "first": "wasm",
+          "typescript": 3523084,
+          "wasm": 1177333
+        },
+        {
+          "first": "wasm",
+          "typescript": 3459958,
+          "wasm": 1178500
+        },
+        {
+          "first": "typescript",
+          "typescript": 3695958,
+          "wasm": 1108667
+        },
+        {
+          "first": "typescript",
+          "typescript": 3322917,
+          "wasm": 1108125
+        },
+        {
+          "first": "wasm",
+          "typescript": 3495250,
+          "wasm": 1186125
+        },
+        {
+          "first": "wasm",
+          "typescript": 3370334,
+          "wasm": 1121750
+        },
+        {
+          "first": "typescript",
+          "typescript": 3536542,
+          "wasm": 1197291
+        },
+        {
+          "first": "typescript",
+          "typescript": 3467458,
+          "wasm": 1249625
+        },
+        {
+          "first": "wasm",
+          "typescript": 3457583,
+          "wasm": 1132208
+        },
+        {
+          "first": "wasm",
+          "typescript": 3621541,
+          "wasm": 1186750
+        },
+        {
+          "first": "typescript",
+          "typescript": 3512667,
+          "wasm": 1126500
+        },
+        {
+          "first": "typescript",
+          "typescript": 3332041,
+          "wasm": 1292333
+        },
+        {
+          "first": "wasm",
+          "typescript": 3385792,
+          "wasm": 1234916
+        },
+        {
+          "first": "wasm",
+          "typescript": 3328833,
+          "wasm": 1110875
+        },
+        {
+          "first": "typescript",
+          "typescript": 3444459,
+          "wasm": 1129125
+        },
+        {
+          "first": "typescript",
+          "typescript": 3378667,
+          "wasm": 1102458
+        },
+        {
+          "first": "wasm",
+          "typescript": 3357542,
+          "wasm": 1164917
+        },
+        {
+          "first": "wasm",
+          "typescript": 3439500,
+          "wasm": 1248875
+        },
+        {
+          "first": "typescript",
+          "typescript": 3349500,
+          "wasm": 1134000
+        },
+        {
+          "first": "typescript",
+          "typescript": 3750458,
+          "wasm": 1146416
+        },
+        {
+          "first": "wasm",
+          "typescript": 3446625,
+          "wasm": 1112625
+        },
+        {
+          "first": "wasm",
+          "typescript": 3447542,
+          "wasm": 1168917
+        },
+        {
+          "first": "typescript",
+          "typescript": 3284583,
+          "wasm": 1165625
+        },
+        {
+          "first": "typescript",
+          "typescript": 3346125,
+          "wasm": 1124750
+        }
+      ]
+    },
+    {
+      "mixed": false,
+      "batchSize": 128,
+      "inputSha": "a874f2fcdb32e2c5dbe338f25fdc45e26e4c72dc51f5fcc50111c7d6cd7b0d39",
+      "outputSha": "517221cfe6a927cdd632fbf156136588743ad481e00f098e36558826404bc9a4",
+      "rowsPerPass": 8192,
+      "sampleRows": 131072,
+      "invalidRows": 0,
+      "pairs": [
+        {
+          "first": "wasm",
+          "typescript": 3193250,
+          "wasm": 817125
+        },
+        {
+          "first": "wasm",
+          "typescript": 3136291,
+          "wasm": 849541
+        },
+        {
+          "first": "typescript",
+          "typescript": 3084583,
+          "wasm": 854209
+        },
+        {
+          "first": "typescript",
+          "typescript": 3015667,
+          "wasm": 813416
+        },
+        {
+          "first": "wasm",
+          "typescript": 3028708,
+          "wasm": 821958
+        },
+        {
+          "first": "wasm",
+          "typescript": 2992917,
+          "wasm": 826250
+        },
+        {
+          "first": "typescript",
+          "typescript": 2989083,
+          "wasm": 851250
+        },
+        {
+          "first": "typescript",
+          "typescript": 3073209,
+          "wasm": 985000
+        },
+        {
+          "first": "wasm",
+          "typescript": 2996916,
+          "wasm": 825334
+        },
+        {
+          "first": "wasm",
+          "typescript": 3128250,
+          "wasm": 818291
+        },
+        {
+          "first": "typescript",
+          "typescript": 3213167,
+          "wasm": 864958
+        },
+        {
+          "first": "typescript",
+          "typescript": 3125625,
+          "wasm": 900709
+        },
+        {
+          "first": "wasm",
+          "typescript": 2993542,
+          "wasm": 812125
+        },
+        {
+          "first": "wasm",
+          "typescript": 3051291,
+          "wasm": 878792
+        },
+        {
+          "first": "typescript",
+          "typescript": 3145792,
+          "wasm": 839250
+        },
+        {
+          "first": "typescript",
+          "typescript": 3054875,
+          "wasm": 893958
+        },
+        {
+          "first": "wasm",
+          "typescript": 2991125,
+          "wasm": 899416
+        },
+        {
+          "first": "wasm",
+          "typescript": 3023291,
+          "wasm": 824375
+        },
+        {
+          "first": "typescript",
+          "typescript": 3061583,
+          "wasm": 923292
+        },
+        {
+          "first": "typescript",
+          "typescript": 3078250,
+          "wasm": 811916
+        },
+        {
+          "first": "wasm",
+          "typescript": 2937833,
+          "wasm": 815750
+        },
+        {
+          "first": "wasm",
+          "typescript": 3096000,
+          "wasm": 843417
+        },
+        {
+          "first": "typescript",
+          "typescript": 3180791,
+          "wasm": 862875
+        },
+        {
+          "first": "typescript",
+          "typescript": 2955916,
+          "wasm": 814625
+        }
+      ]
+    }
+  ],
+  "http": {
+    "batchSize": 64,
+    "accepted": 2281,
+    "rejected": 791,
+    "wasmChannel": "north",
+    "inputSha": "74f8c2b1af6173532b1dcec5bbb360ff5eabd82ff49aa0e305406c6391863d58",
+    "pairs": [
+      {
+        "first": "typescript",
+        "typescript": 6559291,
+        "wasm": 7721375
+      },
+      {
+        "first": "typescript",
+        "typescript": 6592625,
+        "wasm": 7112917
+      },
+      {
+        "first": "wasm",
+        "typescript": 7212042,
+        "wasm": 6998250
+      },
+      {
+        "first": "wasm",
+        "typescript": 7653542,
+        "wasm": 6872000
+      },
+      {
+        "first": "typescript",
+        "typescript": 6561750,
+        "wasm": 8695917
+      },
+      {
+        "first": "typescript",
+        "typescript": 8395958,
+        "wasm": 7367750
+      },
+      {
+        "first": "wasm",
+        "typescript": 6222542,
+        "wasm": 7281917
+      },
+      {
+        "first": "wasm",
+        "typescript": 7337583,
+        "wasm": 7403291
+      },
+      {
+        "first": "typescript",
+        "typescript": 7623333,
+        "wasm": 7013334
+      },
+      {
+        "first": "typescript",
+        "typescript": 6967750,
+        "wasm": 7054958
+      },
+      {
+        "first": "wasm",
+        "typescript": 7172083,
+        "wasm": 7157041
+      },
+      {
+        "first": "wasm",
+        "typescript": 6555167,
+        "wasm": 7216666
+      },
+      {
+        "first": "typescript",
+        "typescript": 7459542,
+        "wasm": 6295458
+      },
+      {
+        "first": "typescript",
+        "typescript": 6935375,
+        "wasm": 7151000
+      },
+      {
+        "first": "wasm",
+        "typescript": 6741125,
+        "wasm": 7528125
+      },
+      {
+        "first": "wasm",
+        "typescript": 6358542,
+        "wasm": 7174584
+      },
+      {
+        "first": "typescript",
+        "typescript": 6941458,
+        "wasm": 7281875
+      },
+      {
+        "first": "typescript",
+        "typescript": 6836375,
+        "wasm": 8047750
+      },
+      {
+        "first": "wasm",
+        "typescript": 6503959,
+        "wasm": 6553750
+      },
+      {
+        "first": "wasm",
+        "typescript": 7337042,
+        "wasm": 6685042
+      },
+      {
+        "first": "typescript",
+        "typescript": 7542042,
+        "wasm": 6390584
+      },
+      {
+        "first": "typescript",
+        "typescript": 5984875,
+        "wasm": 6531375
+      },
+      {
+        "first": "wasm",
+        "typescript": 7023042,
+        "wasm": 7186500
+      },
+      {
+        "first": "wasm",
+        "typescript": 6832709,
+        "wasm": 6415000
+      },
+      {
+        "first": "typescript",
+        "typescript": 6231458,
+        "wasm": 6776250
+      },
+      {
+        "first": "typescript",
+        "typescript": 7562292,
+        "wasm": 7418458
+      },
+      {
+        "first": "wasm",
+        "typescript": 7405000,
+        "wasm": 8311458
+      },
+      {
+        "first": "wasm",
+        "typescript": 6478583,
+        "wasm": 7237500
+      },
+      {
+        "first": "typescript",
+        "typescript": 7649458,
+        "wasm": 7049250
+      },
+      {
+        "first": "typescript",
+        "typescript": 6663542,
+        "wasm": 8421292
+      },
+      {
+        "first": "wasm",
+        "typescript": 5944459,
+        "wasm": 6318000
+      },
+      {
+        "first": "wasm",
+        "typescript": 8689042,
+        "wasm": 8092792
+      },
+      {
+        "first": "typescript",
+        "typescript": 6304833,
+        "wasm": 7025250
+      },
+      {
+        "first": "typescript",
+        "typescript": 7049375,
+        "wasm": 7789917
+      },
+      {
+        "first": "wasm",
+        "typescript": 7461166,
+        "wasm": 7990541
+      },
+      {
+        "first": "wasm",
+        "typescript": 8468625,
+        "wasm": 6730583
+      },
+      {
+        "first": "typescript",
+        "typescript": 6192833,
+        "wasm": 7335041
+      },
+      {
+        "first": "typescript",
+        "typescript": 7309584,
+        "wasm": 8260125
+      },
+      {
+        "first": "wasm",
+        "typescript": 7448250,
+        "wasm": 6801584
+      },
+      {
+        "first": "wasm",
+        "typescript": 6830416,
+        "wasm": 6638167
+      },
+      {
+        "first": "typescript",
+        "typescript": 6879167,
+        "wasm": 7048583
+      },
+      {
+        "first": "typescript",
+        "typescript": 10144541,
+        "wasm": 7286292
+      },
+      {
+        "first": "wasm",
+        "typescript": 7116083,
+        "wasm": 6990250
+      },
+      {
+        "first": "wasm",
+        "typescript": 7075125,
+        "wasm": 7529000
+      },
+      {
+        "first": "typescript",
+        "typescript": 6771125,
+        "wasm": 8259250
+      },
+      {
+        "first": "typescript",
+        "typescript": 8152083,
+        "wasm": 8079916
+      },
+      {
+        "first": "wasm",
+        "typescript": 7828542,
+        "wasm": 8251500
+      },
+      {
+        "first": "wasm",
+        "typescript": 8209208,
+        "wasm": 9753542
+      }
+    ]
+  }
+}

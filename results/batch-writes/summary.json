@@ -1,0 +1,186 @@
+{
+  "metadata": {
+    "timestamp": "2027-01-01T02:48:30.501Z",
+    "quick": false,
+    "seeds": [
+      72817,
+      161803,
+      104729,
+      314159,
+      271828,
+      811357
+    ],
+    "os": "darwin",
+    "release": "27.4.0",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max",
+    "logicalCpus": 10,
+    "node": "v24.22.3",
+    "v8": "13.6.233.17-node.63",
+    "wrangler": "4.177.0",
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "bytes": 18213,
+    "moduleSha256": "1ca27bff0b4dafa8e1a7576bf27cc734e3748bd1fcbbc88321909c3faa43443d",
+    "kernelWarmups": 6,
+    "httpWarmups": 8,
+    "timeUnit": "ns",
+    "pairedRatio": "TypeScript duration / WebAssembly duration",
+    "percentiles": "nearest rank"
+  },
+  "trials": 6,
+  "kernel": [
+    {
+      "mixed": false,
+      "batchSize": 1,
+      "rowsPerSample": 131072,
+      "typescript": {
+        "p50": 12185834,
+        "p95": 12536834
+      },
+      "wasm": {
+        "p50": 8004875,
+        "p95": 8258916
+      },
+      "pairs": 144,
+      "tsFirst": 72,
+      "wasmFaster": 144,
+      "pairedRatio": 1.5189688185936454
+    },
+    {
+      "mixed": false,
+      "batchSize": 16,
+      "rowsPerSample": 131072,
+      "typescript": {
+        "p50": 3414250,
+        "p95": 3591500
+      },
+      "wasm": {
+        "p50": 1149750,
+        "p95": 1262000
+      },
+      "pairs": 144,
+      "tsFirst": 72,
+      "wasmFaster": 144,
+      "pairedRatio": 2.9644460972866544
+    },
+    {
+      "mixed": false,
+      "batchSize": 128,
+      "rowsPerSample": 131072,
+      "typescript": {
+        "p50": 3011459,
+        "p95": 3206334
+      },
+      "wasm": {
+        "p50": 844625,
+        "p95": 959875
+      },
+      "pairs": 144,
+      "tsFirst": 72,
+      "wasmFaster": 144,
+      "pairedRatio": 3.562414076246334
+    },
+    {
+      "mixed": false,
+      "batchSize": 512,
+      "rowsPerSample": 131072,
+      "typescript": {
+        "p50": 2840917,
+        "p95": 3008042
+      },
+      "wasm": {
+        "p50": 727166,
+        "p95": 813708
+      },
+      "pairs": 144,
+      "tsFirst": 72,
+      "wasmFaster": 144,
+      "pairedRatio": 3.9169185577983567
+    },
+    {
+      "mixed": true,
+      "batchSize": 1,
+      "rowsPerSample": 131072,
+      "typescript": {
+        "p50": 12276250,
+        "p95": 12659250
+      },
+      "wasm": {
+        "p50": 8144541,
+        "p95": 8458084
+      },
+      "pairs": 144,
+      "tsFirst": 72,
+      "wasmFaster": 144,
+      "pairedRatio": 1.5064000489955904
+    },
+    {
+      "mixed": true,
+      "batchSize": 16,
+      "rowsPerSample": 131072,
+      "typescript": {
+        "p50": 3420042,
+        "p95": 3623042
+      },
+      "wasm": {
+        "p50": 1219458,
+        "p95": 1361958
+      },
+      "pairs": 144,
+      "tsFirst": 72,
+      "wasmFaster": 144,
+      "pairedRatio": 2.7746495673026796
+    },
+    {
+      "mixed": true,
+      "batchSize": 128,
+      "rowsPerSample": 131072,
+      "typescript": {
+        "p50": 2998625,
+        "p95": 3175708
+      },
+      "wasm": {
+        "p50": 887292,
+        "p95": 1031875
+      },
+      "pairs": 144,
+      "tsFirst": 72,
+      "wasmFaster": 144,
+      "pairedRatio": 3.341331473214286
+    },
+    {
+      "mixed": true,
+      "batchSize": 512,
+      "rowsPerSample": 131072,
+      "typescript": {
+        "p50": 2808209,
+        "p95": 2967042
+      },
+      "wasm": {
+        "p50": 764458,
+        "p95": 889375
+      },
+      "pairs": 144,
+      "tsFirst": 72,
+      "wasmFaster": 144,
+      "pairedRatio": 3.6375624717998534
+    }
+  ],
+  "http": {
+    "batchSize": 64,
+    "accepted": 13818,
+    "rejected": 4614,
+    "typescript": {
+      "p50": 7113125,
+      "p95": 8532834
+    },
+    "wasm": {
+      "p50": 7049250,
+      "p95": 8901250
+    },
+    "pairs": 288,
+    "tsFirst": 144,
+    "wasmFaster": 145,
+    "pairedRatio": 1.002101706557221
+  }
+}
