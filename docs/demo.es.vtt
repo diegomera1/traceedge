@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.680
+Un Worker local procesa lecturas sintéticas de sensores de equipos.
+
+00:00:03.680 --> 00:00:08.140
+Una lectura fuera del intervalo sigue siendo válida. Se conservan el valor y los límites.
+
+00:00:08.140 --> 00:00:11.820
+Se generan 32 filas reproducibles con una semilla. Se elige Rust compilado a Wasm.
+
+00:00:11.820 --> 00:00:15.700
+La validación detecta diez filas incorrectas. No guarda lecturas ni recibos.
+
+00:00:15.700 --> 00:00:19.800
+Se guardan 22 lecturas válidas. El recibo detalla el resultado de cada fila.
+
+00:00:19.800 --> 00:00:22.480
+Se reenvían los mismos bytes a TypeScript. Ambos motores comparten las reglas de persistencia.
+
+00:00:22.480 --> 00:00:27.740
+Hay 22 duplicados y los mismos diez rechazos. No se agregan lecturas.
+
+00:00:27.740 --> 00:00:31.520
+Cada planta mantiene su historial y su límite de solicitudes en un Durable Object.
+
+00:00:31.520 --> 00:00:36.800
+Se comparan seis rondas, separando el coste de validación del tiempo de la solicitud HTTP.
+
+00:00:36.800 --> 00:00:41.480
+En el percentil 95 de HTTP local, TypeScript fue más rápido con las escrituras agrupadas.
+
+00:00:41.480 --> 00:00:45.860
+El cambio mayor se observó al agrupar las escrituras. Las mediciones son locales.
+
+00:00:45.860 --> 00:00:49.960
+Descarga el informe. El repositorio contiene semillas, huellas de entrada y tiempos individuales.
+

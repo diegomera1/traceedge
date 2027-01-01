@@ -2,6 +2,8 @@
 
 **In development · Datos y mediciones locales**
 
+[Ver la demo local · 50 s](docs/demo.mp4) · [Subtítulos en español](docs/demo.es.vtt) · [English captions](docs/demo.en.vtt)
+
 [English](README.md) · [Protocolo](docs/protocol.md) · [Mediciones](docs/evidence.md) · [Entrevista](docs/study.md)
 
 Una planta transmite temperatura, humedad y velocidad de motores. Una entrega puede repetirse o reutilizar una secuencia con un valor distinto. TraceEdge conserva la primera lectura válida, reconoce los reenvíos idénticos y registra los conflictos. Una lectura fuera del intervalo operativo sigue siendo útil.

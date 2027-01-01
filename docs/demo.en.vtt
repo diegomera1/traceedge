@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.680
+Inspect real ingestion results from synthetic equipment sensors on a local Worker.
+
+00:00:03.680 --> 00:00:08.140
+An excursion is a valid observation. It keeps its original measurement and limits.
+
+00:00:08.140 --> 00:00:11.820
+Generate 32 fixed-width readings from a repeatable seed. Choose Rust compiled to Wasm.
+
+00:00:11.820 --> 00:00:15.700
+A dry run identifies 10 malformed rows. No readings or receipts are stored.
+
+00:00:15.700 --> 00:00:19.800
+22 valid readings are committed. The receipt records the result of each input row.
+
+00:00:19.800 --> 00:00:22.480
+Replay the original bytes with TypeScript. Both engines share the same storage rules.
+
+00:00:22.480 --> 00:00:27.740
+22 duplicates and the same 10 rejections. No extra readings are stored.
+
+00:00:27.740 --> 00:00:31.520
+Each plant keeps an independent history and request budget in a Durable Object.
+
+00:00:31.520 --> 00:00:36.800
+Compare six fresh runs. The validation kernel and HTTP path are timed separately.
+
+00:00:36.800 --> 00:00:41.480
+At p95 the local HTTP comparison favors TypeScript after database writes are grouped.
+
+00:00:41.480 --> 00:00:45.860
+The larger observed change came from batching writes. These are loopback measurements.
+
+00:00:45.860 --> 00:00:49.960
+Download a measured report. The repository also includes seeds, input hashes and timings.
+

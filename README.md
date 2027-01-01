@@ -2,6 +2,8 @@
 
 **In development · Local measurements · Synthetic plant telemetry**
 
+[Watch the local demo · 50 s](docs/demo.mp4) · [English captions](docs/demo.en.vtt) · [Subtítulos en español](docs/demo.es.vtt)
+
 [Español](README.es.md) · [Reproducible benchmark](docs/evidence.md) · [Binary protocol](docs/protocol.md) · [OpenAPI](contract/openapi.json) · [Study guide](docs/study.md)
 
 A packing line sends temperature, humidity and motor readings in bursts. Gateways can retry, send damaged data or reuse an event ID with a different value. TraceEdge classifies every record, retains valid observations exactly once per stream identity, and distinguishes an operating excursion from a malformed measurement.
