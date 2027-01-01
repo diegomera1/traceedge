@@ -166,3 +166,43 @@ test('bounded burst rejects excess work, isolates other streams and recovers aft
     })
     .toBe(200)
 })
+
+test('batch storage agrees with a serial reference over mixed first writes, replays and conflicts', async ({
+  request: c,
+}) => {
+  const rowsByKey = new Map<string, Buffer>()
+  const counts = { accepted: 0, rejected: 0, duplicate: 0, conflict: 0 }
+  const previous = await stats(c)
+  for (let trial = 0; trial < 9; trial++) {
+    const rows = Array.from({ length: 128 }, (_, i) =>
+      fixture({
+        sensor: 830001 + (i % 7),
+        sequence: 1 + ((i * 7 + trial * 3) % 13),
+        recorded: 1794996000 + (i % 7),
+        value: trial % 3 === 2 || i % 23 === 0 ? 3100 : 3400,
+        quality: i % 17 === 0 ? 128 : 99,
+      }),
+    )
+    const packet = encode(rows)
+    const expected = rows.map((r, i) => {
+      if (r.quality > 100) return 'rejected'
+      const key = `${r.sensor}/${r.sequence}`
+      const raw = Buffer.from(packet.slice(i * WIDTH, (i + 1) * WIDTH))
+      const existing = rowsByKey.get(key)
+      if (existing) return existing.equals(raw) ? 'duplicate' : 'conflict'
+      rowsByKey.set(key, raw)
+      return 'accepted'
+    })
+    const response = await send(c, packet, trial % 2 ? 'wasm' : 'typescript')
+    expect(response.status()).toBe(200)
+    const receipt: Batch = await response.json()
+    expect(receipt.outcomes.map((r) => r.outcome)).toEqual(expected)
+    for (const name of expected) counts[name]++
+  }
+  const after = await stats(c)
+  expect(after.totals.accepted - previous.totals.accepted).toBe(counts.accepted)
+  expect(after.totals.rejected - previous.totals.rejected).toBe(counts.rejected)
+  expect(after.totals.duplicates - previous.totals.duplicates).toBe(counts.duplicate)
+  expect(after.totals.conflicts - previous.totals.conflicts).toBe(counts.conflict)
+  expect(Object.values(counts).every((n) => n > 0)).toBe(true)
+})
