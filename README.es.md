@@ -8,6 +8,14 @@
 
 Una planta transmite temperatura, humedad y velocidad de motores. Una entrega puede repetirse o reutilizar una secuencia con un valor distinto. TraceEdge conserva la primera lectura válida, reconoce los reenvíos idénticos y registra los conflictos. Una lectura fuera del intervalo operativo sigue siendo útil.
 
+## Recorrido técnico
+
+![¿Coinciden los dos validadores?](docs/decision.es.svg)
+
+Compara los resultados antes que los tiempos. Los validadores reciben los mismos eventos binarios. El ensayo HTTP incluye el costo de almacenamiento compartido. La mediana y el percentil 95 responden preguntas distintas.
+
+[Pruebas y resultados](docs/evidence.md) · [Guía de estudio](docs/study.md) · [Asistencia de IA](docs/AI-ASSISTANCE.md)
+
 ## Ejecutar
 
 Usa Node 24.22.3, npm 11, Git y Rust mediante rustup en macOS o Linux.

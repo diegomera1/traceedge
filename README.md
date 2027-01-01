@@ -44,6 +44,14 @@ The Rust/Wasm module processed mixed, 128-row packets in **6.77 ns per row** at 
 
 The larger observed change followed grouped writes. Median request duration fell from approximately 8.9 ms to 7.1 ms in both cases. Storage versions were measured sequentially. See [timing definitions and limitations](docs/evidence.md) and the [interactive view screenshot](docs/images/benchmark.png).
 
+## Engineering walkthrough
+
+![Do both validators agree?](docs/decision.en.svg)
+
+Compare the outputs before the timings. The same binary events go through both validators, and the HTTP trial includes shared storage overhead. The observed median and tail latency answer different questions.
+
+[Reproduce the checks](docs/evidence.md) · [Study guide](docs/study.md) · [AI assistance](docs/AI-ASSISTANCE.md)
+
 ## Architecture
 
 ```mermaid
